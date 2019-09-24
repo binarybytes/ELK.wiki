@@ -60,3 +60,28 @@ This is great because we don't want to send a long text string off to the stashe
 * -calls the data using rest API 
 
 
+
+**X-Pack (XP)** - adds functionality to to ES and KBN
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrz_fWlEJiV9xmSqYDRvuYtmglLXH8nqJvonK1Z-RAA58Y6aoP)
+
+1. offers security - authorization + authentication to ES+KBN
+* authentication > can integrate with LDAP, AD , etc
+* can also configure users and roles, and what they can access
+2. monitoring - performance of ELK (cpu , mem usage, disk space, etc)
+* can also set up alerts to detect problems (not limited to ELK monitoriing)- can be email, notified on **Slack**, etc
+
+
+**e.g you can monitor if your CPU usage it high, application errors reach a threshold or detect anomalies like a user signing into multiple countries (diff geolocated IPs) within an hour**
+
+3. you can export KBN dashboards and reports as PDFs on demand, or schedule them - this can also have triggered based reports
+* can also have your own personal logo on reports
+* can also export as CSV files
+
+4. ML - interface is KBN and functionality is XP
+
+![pic2](https://user-images.githubusercontent.com/31395956/65476315-7b5db700-de50-11e9-82d7-aa4bb58b951c.png)
+
+
+* you can detect abnormalities in data based on wat the neural networks belives is NORMAL. 
+* this can be coupled with alerting to have a ML job monitoring and alerting
