@@ -85,3 +85,40 @@ This is great because we don't want to send a long text string off to the stashe
 
 * you can detect abnormalities in data based on wat the neural networks belives is NORMAL. 
 * this can be coupled with alerting to have a ML job monitoring and alerting
+
+
+5. **Graph**- _related data + works out of box/ no config needed_
+
+* popular != to relevant
+
+e.g. those who enjoy rolling stones might not like Mozart
+the key factor is **Relevance**, NOT popularity
+
+* exposes an API to integrate this into apps
+* provides a plugin for KBN where u can use graphs
+* UI > drill down , nav, explore related data
+
+
+6. **Elastic Search SQL (ES SQL)**
+
+* -ES queries written in Query DSL (JSON object defining the query)
+* -might be too verbose
+* -can send SQL queries to ES over HTTP or **JDBC driver**
+* -ES translates the SQL query to Query DSL format behind scenes
+
+![pic3](https://user-images.githubusercontent.com/31395956/65476913-81ed2e00-de52-11e9-8aa1-b78d7a10f13a.png)
+
+* -the Translate API respondes with the Query DSL format that was from SQL
+* basically, if you only know SQL, you can write your SQL query, translate it, and see what the Query DSL format looks like to start
+
+
+**Beats** - collection of data-shippers
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKMVcU6D0mq-kuelVB3cy25jsWORpmQhEaOwS1hBbFpIEenFo3lw)
+
+
+* lightweight agents, with single purpose, you install on servers ---> sends data to LS or ES
+
+e.g 1. **FileBeat** sends log entries to ES + LS. this comes shipped with modules for **common log files** (nginx, apache web server)
+
+e.g 2. **MetricBeat** collects system level or service metrics
