@@ -39,6 +39,16 @@ once LS has received a line, we can process it.
 a line from an access log, has various pieces in it. BUT LS just receives the line as a **text string**.
 
 
+so, we need to parse this text string to make sense of it (_structuring this unstructured data_)
+
+We can do this buy writing a **Grok** pattern. This is like a **Regex** (regular expressions)
+
+This helps _match pieces of text_, and store them within fields.
+
+This means we can have a unique field for the status code, request path, the IP address, etc.
+
+This is great because we don't want to send a long text string off to the stashes!
+
 **[K]ibana (KBN)**
 * -used for visualizations and dashboards,
 * metrics, KPIs
