@@ -43,6 +43,8 @@ so, we need to parse this text string to make sense of it (_structuring this uns
 
 We can do this buy writing a **Grok** pattern. This is like a **Regex** (regular expressions)
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR52EV6AttLFuQP4zWmzw6M8S2o9jSVFGkba57CDEORWTBG3d_tmg)
+
 This helps _match pieces of text_, and store them within fields.
 
 This means we can have a unique field for the status code, request path, the IP address, etc.
