@@ -1,6 +1,6 @@
 # Welcome to the ELK wiki!
 
-
+![](https://www.guru99.com/images/tensorflow/082918_1504_ELKStackTut1.png)
 
 **[E]lasticsearch (ES)** - like the google for searching data
 * -optimizes searches
@@ -26,11 +26,17 @@
 * -NOT only a markup language as we can add conditional statements and make a pipeline dynamic
 
 
-e.g  1:
+**e.g  1: processing access logs from a web server**
 
-if we want
+![](https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/bltd908f368097df15a/5d0d59ed970556dd5800ed8b/diagram-logstash-filters.svg)
 
+we can instruct LS to process to read the access log, line by line, and process each line as an event.
+there is an input plugin we can use called "file".
+However, we can use a tool named **Beats** which is better designed for this task.
 
+once LS has received a line, we can process it.
+
+a line from an access log, has various pieces in it. BUT LS just receives the line as a **text string**.
 
 
 **[K]ibana (KBN)**
