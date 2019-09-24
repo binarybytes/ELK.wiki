@@ -28,7 +28,7 @@
 
 **e.g  1: processing access logs from a web server**
 
-![](https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/bltd908f368097df15a/5d0d59ed970556dd5800ed8b/diagram-logstash-filters.svg)
+![pic1](https://user-images.githubusercontent.com/31395956/65475363-50be2f00-de4d-11e9-8256-a52ea61d0c68.png)
 
 we can instruct LS to process to read the access log, line by line, and process each line as an event.
 there is an input plugin we can use called "file".
@@ -46,6 +46,9 @@ We can do this buy writing a **Grok** pattern. This is like a **Regex** (regular
 This helps _match pieces of text_, and store them within fields.
 
 This means we can have a unique field for the status code, request path, the IP address, etc.
+
+![](https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/bltd908f368097df15a/5d0d59ed970556dd5800ed8b/diagram-logstash-filters.svg)
+
 
 This is great because we don't want to send a long text string off to the stashes!
 
